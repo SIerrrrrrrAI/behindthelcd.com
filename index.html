@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Sierra</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Navigation - Edit links as needed -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="images/logo.jpg" alt="Logo" class="logo-img">
+                <span>ES</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Edit text below -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Erick Sierra</h1>
+            <p class="tagline">Tech • Home • Life</p>
+            <a href="#about" class="cta-button">Explore</a>
+        </div>
+        <img src="images/lines1.jpg" alt="Line art" class="floating-art art-1">
+        <img src="images/lines2.jpg" alt="Line art" class="floating-art art-2">
+    </section>
+
+    <!-- About Section - Edit this content -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Based in the Virginia Beach / Norfolk area. Navy veteran with a passion for technology, home automation, networking, and building things that just work.</p>
+                    <p>From optimizing systems to setting up smart home security and troubleshooting hardware — always learning, always improving.</p>
+                    <!-- Add more paragraphs or details here -->
+                </div>
+                <div class="about-art">
+                    <img src="images/lines3.jpg" alt="Line art">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section - Edit cards below -->
+    <section id="interests" class="section alt">
+        <div class="container">
+            <h2>Interests</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="images/lines1.jpg" alt="Line art" class="card-bg">
+                    <div class="card-content">
+                        <h3>Tech & Hardware</h3>
+                        <p>PC optimization, networking, scripting, automation, and troubleshooting. From Windows maintenance to custom setups.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/lines2.jpg" alt="Line art" class="card-bg">
+                    <div class="card-content">
+                        <h3>Home & Projects</h3>
+                        <p>Smart home security, LAN setups, maintenance, and making the house a better place to live and work.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/lines3.jpg" alt="Line art" class="card-bg">
+                    <div class="card-content">
+                        <h3>Gaming & More</h3>
+                        <p>Flight sims, strategy games, FPS, and exploring new tech tools and hardware.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="contact-text">Send a message — it goes straight to my email.</p>
+            
+            <form class="contact-form" action="https://formspree.io/f/mzegdrbv" method="POST">
+                <input type="hidden" name="_subject" value="New message from personal site">
+                <input type="hidden" name="_replyto" value="ericksierra352@gmail.com">
+                
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            
+            <p class="form-note">Or email directly: <a href="mailto:ericksierra352@gmail.com">ericksierra352@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Erick Sierra.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
